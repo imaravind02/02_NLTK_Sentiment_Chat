@@ -1,0 +1,15 @@
+1. open the folder in explorer. In the address bar type "cmd"
+"C:\Users\admin\Documents\Python Scripts\Extra_Projects\02_NLTK_Sentiment_Chat"
+
+2. This will open command prompt. There type "code ." press enter.
+
+3. It will open VS Code  editor. In the file menu bar go to  View and select "Terminal"
+
+4. It will open  	Terminal. there type
+
+    pip install -r requirements.txt  ( this is to be done one time only)
+
+
+5. python app.py
+
+
